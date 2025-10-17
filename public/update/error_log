@@ -1,0 +1,292 @@
+[16-Jul-2023 17:10:33 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:33 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:33 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:33 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:33 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:10:36 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:36 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:36 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:10:37 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:37 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:37 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:37 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:37 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:10:38 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:38 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:38 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:38 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:38 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:10:39 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:39 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:39 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:39 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:39 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:10:50 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:10:50 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:10:50 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:10:50 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:10:50 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:01 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:01 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:01 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:01 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:01 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:12 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:12 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:12 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:12 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:12 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:23 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:23 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:23 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:23 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:23 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:34 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:34 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:34 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:34 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:34 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:45 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:45 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:45 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:45 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:45 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:11:56 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:11:56 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:11:56 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:11:56 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:11:56 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:12:07 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:12:07 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:12:07 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:12:07 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:12:07 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:12:18 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:12:18 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:12:18 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:12:18 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:12:18 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:12:29 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:12:29 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:12:29 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:12:29 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:12:29 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:12:40 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:12:40 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:12:40 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:12:40 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:12:40 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:12:51 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:12:51 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:12:51 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:12:51 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:12:51 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:02 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:02 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:02 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:02 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:02 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:13 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:13 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:13 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:13 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:13 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:24 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:24 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:24 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:24 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:24 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:35 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:35 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:35 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:35 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:35 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:46 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:46 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:46 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:46 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:46 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:13:57 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:13:57 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:13:57 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:13:57 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:13:57 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:14:08 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:14:08 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:14:08 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:14:08 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:14:08 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:14:19 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:14:19 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:14:19 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:14:19 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:14:19 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:14:30 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:14:30 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:14:30 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:14:30 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:14:30 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:14:41 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:14:41 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:14:41 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:14:41 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:14:41 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:14:52 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:14:52 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:14:52 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:14:52 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:14:52 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:03 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:03 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:15:03 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:15:03 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:15:03 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:14 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:14 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:15:14 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:15:14 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:15:14 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:25 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:25 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:15:25 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:15:25 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:15:25 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:36 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:15:36 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:15:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:15:36 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:40 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/search.php on line 4
+[16-Jul-2023 17:15:40 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/search.php on line 17
+[16-Jul-2023 17:15:40 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/search.php on line 21
+[16-Jul-2023 17:15:43 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/search.php on line 4
+[16-Jul-2023 17:15:43 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/search.php on line 17
+[16-Jul-2023 17:15:43 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/search.php on line 21
+[16-Jul-2023 17:15:46 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:46 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:15:46 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:15:46 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:15:46 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:15:48 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:15:51 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:36:52 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:36:52 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:36:52 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:36:52 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:36:52 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:36:54 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:36:54 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:36:54 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:36:54 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:36:54 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:37:05 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:05 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:37:05 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:37:05 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:37:05 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:37:10 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:10 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:37:10 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:37:10 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:37:10 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:37:11 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:11 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 17:37:11 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 17:37:11 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 17:37:11 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 17:37:16 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:19 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:31 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:31 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:31 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/pin.php on line 74
+[16-Jul-2023 17:37:31 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/pin.php on line 75
+[16-Jul-2023 17:37:33 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:33 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:33 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/pin.php on line 74
+[16-Jul-2023 17:37:33 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/pin.php on line 75
+[16-Jul-2023 17:37:34 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:34 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 17:37:34 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/pin.php on line 74
+[16-Jul-2023 17:37:34 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/pin.php on line 75
+[16-Jul-2023 18:14:51 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:14:51 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:14:51 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:14:51 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:14:51 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:03 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:03 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:03 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:03 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:03 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:14 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:14 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:14 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:14 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:14 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:25 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:25 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:25 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:25 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:25 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:36 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:36 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:36 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:36 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:47 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:47 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:47 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:47 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:47 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:15:58 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:15:58 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:15:58 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:15:58 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:15:58 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:16:09 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:16:09 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:16:09 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:16:09 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:16:09 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:16:20 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:16:20 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:16:20 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:16:20 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:16:20 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:16:31 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:16:31 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:16:31 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:16:31 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:16:31 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:16:42 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:16:42 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:16:42 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:16:42 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:16:42 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:16:53 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:16:53 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:16:53 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:16:53 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:16:53 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 18:17:04 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 18:17:04 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 18:17:04 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 18:17:04 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 18:17:04 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 19:41:32 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): No such file or directory in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 19:41:32 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 19:41:32 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 19:41:32 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 19:41:32 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 19:48:16 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): No such file or directory in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 19:48:16 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 19:48:16 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 19:48:16 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 19:48:16 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
+[16-Jul-2023 20:01:18 Asia/Makassar] PHP Warning:  mysqli_connect(): (HY000/2002): Connection refused in /home/konsepsy/public_html/update/koneksi.php on line 4
+[16-Jul-2023 20:01:18 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 93
+[16-Jul-2023 20:01:18 Asia/Makassar] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 97
+[16-Jul-2023 20:01:18 Asia/Makassar] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/konsepsy/public_html/update/waitinglist.php on line 105
+[16-Jul-2023 20:01:18 Asia/Makassar] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/konsepsy/public_html/update/waitinglist.php on line 137
